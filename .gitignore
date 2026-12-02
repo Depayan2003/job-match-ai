@@ -1,0 +1,43 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Raw data
+data/raw/
+
+# Processed data: retain required CSV
+data/processed/*
+!data/processed/jobs_clean.csv
+
+# Embeddings: retain required files
+data/embeddings/*
+!data/embeddings/job_embeddings.npy
+!data/embeddings/job_ids.npy
+
+# Evaluation
+src/evaluation/
+
+# Test files
+**/test_*.py
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Hugging Face model cache
+.cache/
