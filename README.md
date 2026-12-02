@@ -340,8 +340,6 @@ University of Calcutta
 
 GitHub: https://github.com/Depayan2003
 
-Portfolio: https://depayan.vercel.app
-
 ---
 
 ## License
